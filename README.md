@@ -4,7 +4,7 @@
 
 [Namma City Live](https://namma-city.vercel.app)  
 
-A web application (frontend + backend) developed by **Rohan Chargotra** to serve as a community platform / city-services prototype. It demonstrates full-stack concepts and UI/UX features for civic-oriented functionality.
+A web application (frontend + backend) developed by **Shikhar Shourya** to serve as a community platform / city-services prototype. It demonstrates full-stack concepts and UI/UX features for civic-oriented functionality.
 
 ---
 
